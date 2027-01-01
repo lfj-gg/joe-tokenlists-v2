@@ -26225,5 +26225,13 @@
     "decimals": 18,
     "chainId": 143,
     "tags": []
+  },
+  {
+    "chainId": 43114,
+    "address": "0x751C37762005D3Ff5203DD098b986C07fD5e43B9",
+    "decimals": 18,
+    "name": "Cuprium",
+    "symbol": "CUPRM",
+    "tags": []
   }
 ]
